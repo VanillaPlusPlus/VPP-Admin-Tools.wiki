@@ -1,3 +1,6 @@
+### Home:
+- [Main Page](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
+
 ### Installation & Configuration:
  - [Dedicated Server / Local](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki/Installation-&-Configuration)
  - [Game Service Provider](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
