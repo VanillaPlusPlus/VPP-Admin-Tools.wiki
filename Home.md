@@ -4,8 +4,8 @@
 ## The full Wiki that you can explore to help you find all the features of the mod.
 
 ### Installation & Setup:
- - [Guide: (Dedicated Server / Local)](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
- - [Guide: (Game Service Provider)](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
+ - [Dedicated Server / Local](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
+ - [Game Service Provider](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
 
 ### Usage:
  - [General (Keybinds, Hotkeys, etc)](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
