@@ -1,5 +1,5 @@
 ### Installation & Configuration:
- - [Dedicated Server / Local](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
+ - [Dedicated Server / Local](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki/Installation-&-Configuration)
  - [Game Service Provider](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki)
 
 ### Usage:
