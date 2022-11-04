@@ -61,4 +61,6 @@ startup parameter `-profiles=NameOfTheDirectory`
  
  ► I forgot my password, i can't find it in the file all i see is a giant weird line? The password is hashed, as the instructions said in the file...if you lose the raw password you need to recreate a new one. Instructions included in the credentials.txt
  
- ► I made a password, but when i use it ingame it says its wrong? Well, guess you are not cut out to use passwords, since you had a hard time setting it up. We suggest you [disable](#notice) this extra security layer.
+ ► I made a password, but when i use it ingame it says its wrong? Well, guess you are not cut out to use passwords, since you had a hard time setting it up. We suggest you disable this extra security layer. Instructions above.
+ ### 3. Other Configurations (adding non-Super Admins & Customized Permissions for Administrators): 
+ The tool houses many other plugins in which they are configurable directly in-game. Such as creating User Groups and adding Users to those groups. Groups can have different permissions and privileges based on your desire. Read more about how to [Configure a User Group](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki) 
