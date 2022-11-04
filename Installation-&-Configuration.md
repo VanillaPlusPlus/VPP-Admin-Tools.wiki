@@ -41,4 +41,24 @@
 ►**Verify** you are at the correct directory of `profiles` that the name matches what you setup in the 
 startup parameter `-profiles=NameOfTheDirectory`
 
-# Configuration 
+# Configuration
+### 1. Adding Super Admins:
+#### Navigate to your `<profiles>\VPPAdminTools\Permissions\SuperAdmins\SuperAdmins.txt` open the file; this file will contain the Steam64 IDs of the users with the highest Administrator privileges.  Add your Steam64 ID in this file. Instructions on formatting are written in the file. (Find it using [SteamID](https://steamid.io/))
+
+![image](https://user-images.githubusercontent.com/38754008/199930908-a930e0f0-1832-4813-8c2f-6f113d56b350.png) **Troubleshooting:** 
+
+►This is what a Steam64 ID looks like: `76561198420222029`
+
+►I added my Steam64 ID, but i can't use the tool nothing happens in-game. Make sure its ACTUALLY the
+ Steam64 that belongs to the profile you are using to play DayZ with. DON'T copy the random numbers from your steam profile URL as a Steam64 ID, custom profiles don't match up with the real ID.
+
+ ### 2. Creating Credentials (Password):
+ Navigate to your `<profiles>\VPPAdminTools\Permissions\credentials.txt` open the file and read the instructions within on how to create your password.
+ #### Notice:
+ This step of the configuration is important and by default *REQUIRED*, however you can disable this extra security layer by adding the following `vppDisablePassword = 1;` to your DayZ Server configuration file `serverDZ.cfg`AND by that you can SKIP adding a password.
+ 
+ ![image](https://user-images.githubusercontent.com/38754008/199930908-a930e0f0-1832-4813-8c2f-6f113d56b350.png) **Troubleshooting:**
+ 
+ ► I forgot my password, i can't find it in the file all i see is a giant weird line? The password is hashed, as the instructions said in the file...if you lose the raw password you need to recreate a new one. Instructions included in the credentials.txt
+ 
+ ► I made a password, but when i use it ingame it says its wrong? Well, guess you are not cut out to use passwords, since you had a hard time setting it up. We suggest you [disable](https://github.com/VanillaPlusPlus/VPP-Admin-Tools/wiki/Installation-%26-Configuration/_edit#notice) this extra security layer.
